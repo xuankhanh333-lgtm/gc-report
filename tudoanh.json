@@ -1,6 +1,6 @@
 {
-  "stamp": "20261203_0017",
-  "generated_at": 1796257025,
+  "stamp": "20261203_0528",
+  "generated_at": 1796275685,
   "range": {
     "start": "2026-11-03",
     "end": "2026-12-03"
@@ -154,6 +154,13 @@
           "propTradingNetValue": 150430305000.0,
           "propTradingNetDealValue": 150430305000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 20.05,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -282,285 +289,12 @@
           "close": 20.35,
           "foreignNetVolume": 22841.0,
           "foreignNetValue": 454231691.16400146
-        }
-      ]
-    },
-    "BAF": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 30.8,
-          "propTradingNetValue": 191205000.0,
-          "propTradingNetDealValue": 191205000.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 30.95,
-          "propTradingNetValue": 15500000.0,
-          "propTradingNetDealValue": 15500000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 30.7,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 30.9,
-          "propTradingNetValue": 274950000.0,
-          "propTradingNetDealValue": 274950000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 31.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 30.95,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 30.95,
-          "propTradingNetValue": -58235000.0,
-          "propTradingNetDealValue": -58235000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 30.7,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 30.95,
-          "propTradingNetValue": 277350000.0,
-          "propTradingNetDealValue": 277350000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 31.35,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 31.3,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 31.15,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 30.95,
-          "propTradingNetValue": 132870000.0,
-          "propTradingNetDealValue": 132870000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 30.8,
-          "propTradingNetValue": -283360000.0,
-          "propTradingNetDealValue": -283360000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 30.8,
-          "propTradingNetValue": 9165000.0,
-          "propTradingNetDealValue": 9165000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 30.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 29.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 30.5,
-          "propTradingNetValue": -269100000.0,
-          "propTradingNetDealValue": -269100000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 30.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 30.85,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 31.0,
-          "propTradingNetValue": 15400000.0,
-          "propTradingNetDealValue": 15400000.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 30.8,
-          "foreignNetVolume": 310700.0,
-          "foreignNetValue": 9487969497.213978
-        },
-        {
-          "date": "2026-11-04",
-          "close": 30.95,
-          "foreignNetVolume": 122200.0,
-          "foreignNetValue": 3772700026.2068243
-        },
-        {
-          "date": "2026-11-05",
-          "close": 30.7,
-          "foreignNetVolume": -338900.0,
-          "foreignNetValue": -10424690297.057617
-        },
-        {
-          "date": "2026-11-06",
-          "close": 30.9,
-          "foreignNetVolume": -59500.0,
-          "foreignNetValue": -1810172444.751381
-        },
-        {
-          "date": "2026-11-09",
-          "close": 31.0,
-          "foreignNetVolume": 50700.0,
-          "foreignNetValue": 1563841177.539524
-        },
-        {
-          "date": "2026-11-10",
-          "close": 30.95,
-          "foreignNetVolume": -117000.0,
-          "foreignNetValue": -3611441647.20016
-        },
-        {
-          "date": "2026-11-11",
-          "close": 30.95,
-          "foreignNetVolume": -70488.0,
-          "foreignNetValue": -2169478347.7398577
-        },
-        {
-          "date": "2026-11-12",
-          "close": 30.7,
-          "foreignNetVolume": 7697.0,
-          "foreignNetValue": 235572517.7348237
-        },
-        {
-          "date": "2026-11-13",
-          "close": 30.95,
-          "foreignNetVolume": 110900.0,
-          "foreignNetValue": 3410950068.7508707
-        },
-        {
-          "date": "2026-11-16",
-          "close": 31.35,
-          "foreignNetVolume": 594100.0,
-          "foreignNetValue": 18502835296.612766
-        },
-        {
-          "date": "2026-11-17",
-          "close": 31.3,
-          "foreignNetVolume": -106700.0,
-          "foreignNetValue": -3327062259.285426
-        },
-        {
-          "date": "2026-11-18",
-          "close": 31.15,
-          "foreignNetVolume": -245500.0,
-          "foreignNetValue": -7620361514.760675
-        },
-        {
-          "date": "2026-11-19",
-          "close": 30.95,
-          "foreignNetVolume": -214999.0,
-          "foreignNetValue": -6639163787.557577
-        },
-        {
-          "date": "2026-11-20",
-          "close": 30.8,
-          "foreignNetVolume": -66600.0,
-          "foreignNetValue": -2031634477.4463892
-        },
-        {
-          "date": "2026-11-23",
-          "close": 30.8,
-          "foreignNetVolume": 98400.0,
-          "foreignNetValue": 3013364495.378928
-        },
-        {
-          "date": "2026-11-25",
-          "close": 30.6,
-          "foreignNetVolume": -55600.0,
-          "foreignNetValue": -1703260335.9086328
-        },
-        {
-          "date": "2026-11-26",
-          "close": 29.9,
-          "foreignNetVolume": -719499.0,
-          "foreignNetValue": -21664635596.352795
-        },
-        {
-          "date": "2026-11-27",
-          "close": 30.5,
-          "foreignNetVolume": 42400.0,
-          "foreignNetValue": 1269263143.8127089
-        },
-        {
-          "date": "2026-11-30",
-          "close": 30.9,
-          "foreignNetVolume": 34055.0,
-          "foreignNetValue": 1045850629.5893393
-        },
-        {
-          "date": "2026-12-01",
-          "close": 30.85,
-          "foreignNetVolume": -85100.0,
-          "foreignNetValue": -2624943314.5695367
-        },
-        {
-          "date": "2026-12-02",
-          "close": 31.0,
-          "foreignNetVolume": 9500.0,
-          "foreignNetValue": 291748625.3763056
+          "date": "2026-12-03",
+          "close": 20.05,
+          "foreignNetVolume": -521000.0,
+          "foreignNetValue": -10460956135.87801
         }
       ]
     },
@@ -712,6 +446,13 @@
           "propTradingNetValue": -316285000.0,
           "propTradingNetDealValue": -316285000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 29.85,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -840,6 +581,12 @@
           "close": 29.9,
           "foreignNetVolume": -162173.0,
           "foreignNetValue": -4888709092.031128
+        },
+        {
+          "date": "2026-12-03",
+          "close": 29.85,
+          "foreignNetVolume": 95364.0,
+          "foreignNetValue": 2843154097.0037193
         }
       ]
     },
@@ -991,6 +738,13 @@
           "propTradingNetValue": -514145000.0,
           "propTradingNetDealValue": -514145000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 23.5,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -1119,6 +873,12 @@
           "close": 23.45,
           "foreignNetVolume": -3839300.0,
           "foreignNetValue": -90698040531.43626
+        },
+        {
+          "date": "2026-12-03",
+          "close": 23.5,
+          "foreignNetVolume": -1138700.0,
+          "foreignNetValue": -26699808011.687332
         }
       ]
     },
@@ -1270,6 +1030,13 @@
           "propTradingNetValue": -16873320000.0,
           "propTradingNetDealValue": -16873320000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 29.9,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -1398,564 +1165,12 @@
           "close": 30.35,
           "foreignNetVolume": 962545.0,
           "foreignNetValue": 29095657539.772614
-        }
-      ]
-    },
-    "DCM": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 32.65,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 33.0,
-          "propTradingNetValue": -35350000.0,
-          "propTradingNetDealValue": -35350000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 32.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 32.1,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 30.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 30.1,
-          "propTradingNetValue": -276780000.0,
-          "propTradingNetDealValue": -276780000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 30.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 30.65,
-          "propTradingNetValue": 6020000.0,
-          "propTradingNetDealValue": 6020000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 30.2,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 30.65,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
+          "date": "2026-12-03",
           "close": 29.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 29.9,
-          "propTradingNetValue": -119200000.0,
-          "propTradingNetDealValue": -119200000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 30.15,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 30.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 30.55,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 30.55,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 29.6,
-          "propTradingNetValue": 159840000.0,
-          "propTradingNetDealValue": 159840000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 30.45,
-          "propTradingNetValue": 95865000.0,
-          "propTradingNetDealValue": 95865000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 30.35,
-          "propTradingNetValue": 24380000.0,
-          "propTradingNetDealValue": 24380000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 30.55,
-          "propTradingNetValue": -58035000.0,
-          "propTradingNetDealValue": -58035000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 30.9,
-          "propTradingNetValue": -148330000.0,
-          "propTradingNetDealValue": -148330000.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 32.65,
-          "foreignNetVolume": 270200.0,
-          "foreignNetValue": 8759600531.25
-        },
-        {
-          "date": "2026-11-04",
-          "close": 33.0,
-          "foreignNetVolume": 93700.0,
-          "foreignNetValue": 3083002729.1066284
-        },
-        {
-          "date": "2026-11-05",
-          "close": 32.4,
-          "foreignNetVolume": -269400.0,
-          "foreignNetValue": -8808675233.630728
-        },
-        {
-          "date": "2026-11-06",
-          "close": 32.1,
-          "foreignNetVolume": 328800.0,
-          "foreignNetValue": 10627109148.872896
-        },
-        {
-          "date": "2026-11-09",
-          "close": 30.9,
-          "foreignNetVolume": -286100.0,
-          "foreignNetValue": -8963597935.61022
-        },
-        {
-          "date": "2026-11-10",
-          "close": 30.1,
-          "foreignNetVolume": -991398.0,
-          "foreignNetValue": -30227582088.67495
-        },
-        {
-          "date": "2026-11-11",
-          "close": 30.0,
-          "foreignNetVolume": -715100.0,
-          "foreignNetValue": -21536289503.27016
-        },
-        {
-          "date": "2026-11-12",
-          "close": 30.65,
-          "foreignNetVolume": -176602.0,
-          "foreignNetValue": -5341975817.986969
-        },
-        {
-          "date": "2026-11-13",
-          "close": 30.2,
-          "foreignNetVolume": 235800.0,
-          "foreignNetValue": 7184205766.972214
-        },
-        {
-          "date": "2026-11-16",
-          "close": 30.65,
-          "foreignNetVolume": 432500.0,
-          "foreignNetValue": 13161795510.341862
-        },
-        {
-          "date": "2026-11-17",
-          "close": 29.9,
-          "foreignNetVolume": -178871.0,
-          "foreignNetValue": -5379791991.007961
-        },
-        {
-          "date": "2026-11-18",
-          "close": 29.9,
-          "foreignNetVolume": 515600.0,
-          "foreignNetValue": 15498644658.749838
-        },
-        {
-          "date": "2026-11-19",
-          "close": 30.15,
-          "foreignNetVolume": 261730.0,
-          "foreignNetValue": 7872099538.606308
-        },
-        {
-          "date": "2026-11-20",
-          "close": 30.4,
-          "foreignNetVolume": 521900.0,
-          "foreignNetValue": 15818786144.074423
-        },
-        {
-          "date": "2026-11-23",
-          "close": 30.55,
-          "foreignNetVolume": 203100.0,
-          "foreignNetValue": 6183785367.197974
-        },
-        {
-          "date": "2026-11-25",
-          "close": 30.55,
-          "foreignNetVolume": 289100.0,
-          "foreignNetValue": 8854422623.363544
-        },
-        {
-          "date": "2026-11-26",
-          "close": 29.6,
-          "foreignNetVolume": 894750.0,
-          "foreignNetValue": 26509024822.88073
-        },
-        {
-          "date": "2026-11-27",
-          "close": 30.45,
-          "foreignNetVolume": 81793.0,
-          "foreignNetValue": 2452078850.7384644
-        },
-        {
-          "date": "2026-11-30",
-          "close": 30.35,
-          "foreignNetVolume": -35100.0,
-          "foreignNetValue": -1068445747.7178423
-        },
-        {
-          "date": "2026-12-01",
-          "close": 30.55,
-          "foreignNetVolume": 169977.0,
-          "foreignNetValue": 5184646719.4281845
-        },
-        {
-          "date": "2026-12-02",
-          "close": 30.9,
-          "foreignNetVolume": -174200.0,
-          "foreignNetValue": -5377716848.880968
-        }
-      ]
-    },
-    "DPM": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 19.25,
-          "propTradingNetValue": 973500000.0,
-          "propTradingNetDealValue": 973500000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-04",
-          "close": 19.8,
-          "propTradingNetValue": 719645000.0,
-          "propTradingNetDealValue": 719645000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 19.65,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 19.65,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 19.3,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 19.45,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 19.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 19.55,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 19.55,
-          "propTradingNetValue": -588000000.0,
-          "propTradingNetDealValue": -588000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 19.45,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 19.1,
-          "propTradingNetValue": 576000000.0,
-          "propTradingNetDealValue": 576000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 18.4,
-          "propTradingNetValue": 378850000.0,
-          "propTradingNetDealValue": 378850000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 18.55,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 18.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 18.3,
-          "propTradingNetValue": 5445000.0,
-          "propTradingNetDealValue": 5445000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 18.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 17.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 18.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 17.95,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 17.75,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 17.8,
-          "propTradingNetValue": 8925000.0,
-          "propTradingNetDealValue": 8925000.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 19.25,
-          "foreignNetVolume": -46300.0,
-          "foreignNetValue": -896728702.3365554
-        },
-        {
-          "date": "2026-11-04",
-          "close": 19.8,
-          "foreignNetVolume": -12374.0,
-          "foreignNetValue": -241687979.26442283
-        },
-        {
-          "date": "2026-11-05",
-          "close": 19.65,
-          "foreignNetVolume": -385092.0,
-          "foreignNetValue": -7622397053.626944
-        },
-        {
-          "date": "2026-11-06",
-          "close": 19.65,
-          "foreignNetVolume": 40951.0,
-          "foreignNetValue": 808969933.3076175
-        },
-        {
-          "date": "2026-11-09",
-          "close": 19.3,
-          "foreignNetVolume": -44900.0,
-          "foreignNetValue": -876242378.1971396
-        },
-        {
-          "date": "2026-11-10",
-          "close": 19.45,
-          "foreignNetVolume": -20737.0,
-          "foreignNetValue": -402362977.39599895
-        },
-        {
-          "date": "2026-11-11",
-          "close": 19.4,
-          "foreignNetVolume": -53212.0,
-          "foreignNetValue": -1032339330.1994302
-        },
-        {
-          "date": "2026-11-12",
-          "close": 19.55,
-          "foreignNetVolume": -64600.0,
-          "foreignNetValue": -1257951777.3788152
-        },
-        {
-          "date": "2026-11-13",
-          "close": 19.55,
-          "foreignNetVolume": 87900.0,
-          "foreignNetValue": 1721222909.0307956
-        },
-        {
-          "date": "2026-11-16",
-          "close": 19.45,
-          "foreignNetVolume": 28400.0,
-          "foreignNetValue": 553253309.5131755
-        },
-        {
-          "date": "2026-11-17",
-          "close": 19.1,
-          "foreignNetVolume": -120658.0,
-          "foreignNetValue": -2312034983.762681
-        },
-        {
-          "date": "2026-11-18",
-          "close": 18.4,
-          "foreignNetVolume": -55100.0,
-          "foreignNetValue": -1029904732.5475975
-        },
-        {
-          "date": "2026-11-19",
-          "close": 18.55,
-          "foreignNetVolume": 57798.0,
-          "foreignNetValue": 1071522615.988554
-        },
-        {
-          "date": "2026-11-20",
-          "close": 18.4,
-          "foreignNetVolume": 24250.0,
-          "foreignNetValue": 449189017.26477677
-        },
-        {
-          "date": "2026-11-23",
-          "close": 18.3,
-          "foreignNetVolume": -55500.0,
-          "foreignNetValue": -1010875875.063873
-        },
-        {
-          "date": "2026-11-25",
-          "close": 18.0,
-          "foreignNetVolume": -133516.0,
-          "foreignNetValue": -2433724720.1451626
-        },
-        {
-          "date": "2026-11-26",
-          "close": 17.4,
-          "foreignNetVolume": 208800.0,
-          "foreignNetValue": 3666846991.7976484
-        },
-        {
-          "date": "2026-11-27",
-          "close": 18.0,
-          "foreignNetVolume": 376400.0,
-          "foreignNetValue": 6652563768.581759
-        },
-        {
-          "date": "2026-11-30",
-          "close": 17.95,
-          "foreignNetVolume": 12820.0,
-          "foreignNetValue": 230318302.5210085
-        },
-        {
-          "date": "2026-12-01",
-          "close": 17.75,
-          "foreignNetVolume": -217507.0,
-          "foreignNetValue": -3888011329.831284
-        },
-        {
-          "date": "2026-12-02",
-          "close": 17.8,
-          "foreignNetVolume": -263500.0,
-          "foreignNetValue": -4738027745.164575
+          "foreignNetVolume": 50600.0,
+          "foreignNetValue": 1516342066.0230455
         }
       ]
     },
@@ -2107,6 +1322,13 @@
           "propTradingNetValue": 18360000.0,
           "propTradingNetDealValue": 18360000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 10.1,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -2235,285 +1457,12 @@
           "close": 10.15,
           "foreignNetVolume": -799500.0,
           "foreignNetValue": -8187127450.257921
-        }
-      ]
-    },
-    "EIB": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 16.05,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 16.55,
-          "propTradingNetValue": 1451705000.0,
-          "propTradingNetDealValue": 1451705000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 16.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 16.2,
-          "propTradingNetValue": -30970000.0,
-          "propTradingNetDealValue": -30970000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 16.25,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 16.35,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 16.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 16.2,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 16.2,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 16.15,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 15.95,
-          "propTradingNetValue": -301415000.0,
-          "propTradingNetDealValue": -301415000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 15.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 15.8,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 15.75,
-          "propTradingNetValue": -26520000.0,
-          "propTradingNetDealValue": -26520000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 15.9,
-          "propTradingNetValue": 23325000.0,
-          "propTradingNetDealValue": 23325000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 15.8,
-          "propTradingNetValue": -166665000.0,
-          "propTradingNetDealValue": -166665000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 14.75,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 15.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 15.05,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 15.2,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 15.3,
-          "propTradingNetValue": 68540000.0,
-          "propTradingNetDealValue": 68540000.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 16.05,
-          "foreignNetVolume": -177200.0,
-          "foreignNetValue": -2851621029.360308
-        },
-        {
-          "date": "2026-11-04",
-          "close": 16.55,
-          "foreignNetVolume": -336700.0,
-          "foreignNetValue": -5512095790.170951
-        },
-        {
-          "date": "2026-11-05",
-          "close": 16.4,
-          "foreignNetVolume": -573300.0,
-          "foreignNetValue": -9541881013.149387
-        },
-        {
-          "date": "2026-11-06",
-          "close": 16.2,
-          "foreignNetVolume": 131262.0,
-          "foreignNetValue": 2128255294.9154341
-        },
-        {
-          "date": "2026-11-09",
-          "close": 16.25,
-          "foreignNetVolume": -117500.0,
-          "foreignNetValue": -1907306246.184583
-        },
-        {
-          "date": "2026-11-10",
-          "close": 16.35,
-          "foreignNetVolume": -86000.0,
-          "foreignNetValue": -1409456618.280867
-        },
-        {
-          "date": "2026-11-11",
-          "close": 16.4,
-          "foreignNetVolume": -107100.0,
-          "foreignNetValue": -1757588304.9242425
-        },
-        {
-          "date": "2026-11-12",
-          "close": 16.2,
-          "foreignNetVolume": -107500.0,
-          "foreignNetValue": -1750530976.5814064
-        },
-        {
-          "date": "2026-11-13",
-          "close": 16.2,
-          "foreignNetVolume": -39600.0,
-          "foreignNetValue": -641686445.4799627
-        },
-        {
-          "date": "2026-11-16",
-          "close": 16.15,
-          "foreignNetVolume": 14800.0,
-          "foreignNetValue": 239544971.58726764
-        },
-        {
-          "date": "2026-11-17",
-          "close": 15.95,
-          "foreignNetVolume": -242489.0,
-          "foreignNetValue": -3886746669.83871
-        },
-        {
-          "date": "2026-11-18",
-          "close": 15.9,
-          "foreignNetVolume": -412000.0,
-          "foreignNetValue": -6535833236.391572
-        },
-        {
-          "date": "2026-11-19",
-          "close": 15.8,
-          "foreignNetVolume": -398900.0,
-          "foreignNetValue": -6329164290.212307
-        },
-        {
-          "date": "2026-11-20",
-          "close": 15.75,
-          "foreignNetVolume": -65100.0,
-          "foreignNetValue": -1016220502.5292579
-        },
-        {
-          "date": "2026-11-23",
-          "close": 15.9,
-          "foreignNetVolume": -7100.0,
-          "foreignNetValue": -111156922.8988679
-        },
-        {
-          "date": "2026-11-25",
-          "close": 15.8,
-          "foreignNetVolume": 32300.0,
-          "foreignNetValue": 510007717.475523
-        },
-        {
-          "date": "2026-11-26",
-          "close": 14.75,
-          "foreignNetVolume": 123400.0,
-          "foreignNetValue": 1859921636.141849
-        },
-        {
-          "date": "2026-11-27",
-          "close": 15.0,
-          "foreignNetVolume": 22500.0,
-          "foreignNetValue": 334356323.84237176
-        },
-        {
-          "date": "2026-11-30",
-          "close": 15.05,
-          "foreignNetVolume": -600.0,
-          "foreignNetValue": -8968564.007421255
-        },
-        {
-          "date": "2026-12-01",
-          "close": 15.2,
-          "foreignNetVolume": -34900.0,
-          "foreignNetValue": -532695853.21007204
-        },
-        {
-          "date": "2026-12-02",
-          "close": 15.3,
-          "foreignNetVolume": 10000.0,
-          "foreignNetValue": 152149338.7155
+          "date": "2026-12-03",
+          "close": 10.1,
+          "foreignNetVolume": 20000.0,
+          "foreignNetValue": 202490996.4568267
         }
       ]
     },
@@ -2665,6 +1614,13 @@
           "propTradingNetValue": -42585785000.0,
           "propTradingNetDealValue": -42585785000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 45.35,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -2793,6 +1749,12 @@
           "close": 45.1,
           "foreignNetVolume": 294149.0,
           "foreignNetValue": 13415167448.806656
+        },
+        {
+          "date": "2026-12-03",
+          "close": 45.35,
+          "foreignNetVolume": 663630.0,
+          "foreignNetValue": 29678115787.84433
         }
       ]
     },
@@ -2944,6 +1906,13 @@
           "propTradingNetValue": 32555000.0,
           "propTradingNetDealValue": 32555000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 18.7,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -3072,285 +2041,12 @@
           "close": 19.05,
           "foreignNetVolume": -805490.0,
           "foreignNetValue": -15432440794.075642
-        }
-      ]
-    },
-    "HCM": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 23.6,
-          "propTradingNetValue": -23200000.0,
-          "propTradingNetDealValue": -23200000.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 24.25,
-          "propTradingNetValue": 1449780000.0,
-          "propTradingNetDealValue": 1449780000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 24.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 23.55,
-          "propTradingNetValue": -464175000.0,
-          "propTradingNetDealValue": -464175000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 23.25,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 23.45,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 23.2,
-          "propTradingNetValue": -16261000.0,
-          "propTradingNetDealValue": -16261000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 23.2,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 22.95,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 23.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 23.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 23.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 23.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 23.0,
-          "propTradingNetValue": -22850000.0,
-          "propTradingNetDealValue": -22850000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 23.0,
-          "propTradingNetValue": 18160000.0,
-          "propTradingNetDealValue": 18160000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 23.0,
-          "propTradingNetValue": -121490000.0,
-          "propTradingNetDealValue": -121490000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 22.25,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 22.25,
-          "propTradingNetValue": 322025000.0,
-          "propTradingNetDealValue": 322025000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 22.25,
-          "propTradingNetValue": 26520000.0,
-          "propTradingNetDealValue": 26520000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 22.75,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 22.65,
-          "propTradingNetValue": 31780000.0,
-          "propTradingNetDealValue": 31780000.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 23.6,
-          "foreignNetVolume": 39175.0,
-          "foreignNetValue": 920198172.8021672
-        },
-        {
-          "date": "2026-11-04",
-          "close": 24.25,
-          "foreignNetVolume": 9791.0,
-          "foreignNetValue": 237245879.10784912
-        },
-        {
-          "date": "2026-11-05",
-          "close": 24.0,
-          "foreignNetVolume": -310027.0,
-          "foreignNetValue": -7495542827.074375
-        },
-        {
-          "date": "2026-11-06",
-          "close": 23.55,
-          "foreignNetVolume": 118700.0,
-          "foreignNetValue": 2805902840.1910777
-        },
-        {
-          "date": "2026-11-09",
-          "close": 23.25,
-          "foreignNetVolume": -136200.0,
-          "foreignNetValue": -3153189294.5441027
-        },
-        {
-          "date": "2026-11-10",
-          "close": 23.45,
-          "foreignNetVolume": 918500.0,
-          "foreignNetValue": 21650072250.19633
-        },
-        {
-          "date": "2026-11-11",
-          "close": 23.2,
-          "foreignNetVolume": -288705.0,
-          "foreignNetValue": -6697963997.368422
-        },
-        {
-          "date": "2026-11-12",
-          "close": 23.2,
-          "foreignNetVolume": 306900.0,
-          "foreignNetValue": 7060479743.873564
-        },
-        {
-          "date": "2026-11-13",
-          "close": 22.95,
-          "foreignNetVolume": -65497.0,
-          "foreignNetValue": -1504269219.215059
-        },
-        {
-          "date": "2026-11-16",
-          "close": 23.0,
-          "foreignNetVolume": 149400.0,
-          "foreignNetValue": 3435374256.7623463
-        },
-        {
-          "date": "2026-11-17",
-          "close": 23.0,
-          "foreignNetVolume": -56900.0,
-          "foreignNetValue": -1306647071.6742964
-        },
-        {
-          "date": "2026-11-18",
-          "close": 23.0,
-          "foreignNetVolume": 235500.0,
-          "foreignNetValue": 5396319483.233532
-        },
-        {
-          "date": "2026-11-19",
-          "close": 23.0,
-          "foreignNetVolume": -481346.0,
-          "foreignNetValue": -11040100972.02387
-        },
-        {
-          "date": "2026-11-20",
-          "close": 23.0,
-          "foreignNetVolume": -597305.0,
-          "foreignNetValue": -13672373989.658428
-        },
-        {
-          "date": "2026-11-23",
-          "close": 23.0,
-          "foreignNetVolume": -17500.0,
-          "foreignNetValue": -400608385.88884515
-        },
-        {
-          "date": "2026-11-25",
-          "close": 23.0,
-          "foreignNetVolume": 1215088.0,
-          "foreignNetValue": 27925526623.73036
-        },
-        {
-          "date": "2026-11-26",
-          "close": 22.25,
-          "foreignNetVolume": 412100.0,
-          "foreignNetValue": 9328166926.432783
-        },
-        {
-          "date": "2026-11-27",
-          "close": 22.25,
-          "foreignNetVolume": -103300.0,
-          "foreignNetValue": -2320569530.509662
-        },
-        {
-          "date": "2026-11-30",
-          "close": 22.25,
-          "foreignNetVolume": -132400.0,
-          "foreignNetValue": -2926888909.5012665
-        },
-        {
-          "date": "2026-12-01",
-          "close": 22.75,
-          "foreignNetVolume": 513800.0,
-          "foreignNetValue": 11625963174.355236
-        },
-        {
-          "date": "2026-12-02",
-          "close": 22.65,
-          "foreignNetVolume": -2100.0,
-          "foreignNetValue": -47647656.49825239
+          "date": "2026-12-03",
+          "close": 18.7,
+          "foreignNetVolume": -145700.0,
+          "foreignNetValue": -2734102210.0790873
         }
       ]
     },
@@ -3502,6 +2198,13 @@
           "propTradingNetValue": -17853229000.0,
           "propTradingNetDealValue": -17853229000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 21.05,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -3630,6 +2333,12 @@
           "close": 21.2,
           "foreignNetVolume": -39844878.0,
           "foreignNetValue": -844526407575.3652
+        },
+        {
+          "date": "2026-12-03",
+          "close": 21.05,
+          "foreignNetVolume": -1699399.0,
+          "foreignNetValue": -35808083006.28688
         }
       ]
     },
@@ -3781,6 +2490,13 @@
           "propTradingNetValue": -19042305000.0,
           "propTradingNetDealValue": -19042305000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 20.05,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -3909,285 +2625,12 @@
           "close": 20.05,
           "foreignNetVolume": 926675.0,
           "foreignNetValue": 18691033551.894115
-        }
-      ]
-    },
-    "HUT": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 12.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 12.7,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 12.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 12.7,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 12.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 12.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 12.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 12.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 12.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 12.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 12.5,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 12.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 12.4,
-          "propTradingNetValue": 58063600000.0,
-          "propTradingNetDealValue": 58063600000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 12.4,
-          "propTradingNetValue": 54592560000.0,
-          "propTradingNetDealValue": 54592560000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 12.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 12.4,
-          "propTradingNetValue": 51492720000.0,
-          "propTradingNetDealValue": 51492720000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 12.3,
-          "propTradingNetValue": 47231000000.0,
-          "propTradingNetDealValue": 47231000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 12.3,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 12.3,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 13.3,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 12.1,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 12.4,
-          "foreignNetVolume": -27500.0,
-          "foreignNetValue": -337178169.53850615
-        },
-        {
-          "date": "2026-11-04",
-          "close": 12.7,
-          "foreignNetVolume": 58400.0,
-          "foreignNetValue": 733877698.8214754
-        },
-        {
-          "date": "2026-11-05",
-          "close": 12.6,
-          "foreignNetVolume": -81000.0,
-          "foreignNetValue": -1020486002.3533211
-        },
-        {
-          "date": "2026-11-06",
-          "close": 12.7,
-          "foreignNetVolume": 73400.0,
-          "foreignNetValue": 920276019.8699865
-        },
-        {
-          "date": "2026-11-09",
-          "close": 12.6,
-          "foreignNetVolume": -83400.0,
-          "foreignNetValue": -1043464133.9106126
-        },
-        {
-          "date": "2026-11-10",
-          "close": 12.9,
-          "foreignNetVolume": 307400.0,
-          "foreignNetValue": 3919655905.23578
-        },
-        {
-          "date": "2026-11-11",
-          "close": 12.9,
-          "foreignNetVolume": 51000.0,
-          "foreignNetValue": 653437136.130137
-        },
-        {
-          "date": "2026-11-12",
-          "close": 12.6,
-          "foreignNetVolume": -162800.0,
-          "foreignNetValue": -2077456604.1162229
-        },
-        {
-          "date": "2026-11-13",
-          "close": 12.6,
-          "foreignNetVolume": -16324.0,
-          "foreignNetValue": -205657078.7504488
-        },
-        {
-          "date": "2026-11-16",
-          "close": 12.6,
-          "foreignNetVolume": 10600.0,
-          "foreignNetValue": 132956059.06313646
-        },
-        {
-          "date": "2026-11-17",
-          "close": 12.5,
-          "foreignNetVolume": -53200.0,
-          "foreignNetValue": -660138638.716017
-        },
-        {
-          "date": "2026-11-18",
-          "close": 12.4,
-          "foreignNetVolume": -300.0,
-          "foreignNetValue": -3703821.371039912
-        },
-        {
-          "date": "2026-11-19",
-          "close": 12.4,
-          "foreignNetVolume": -93400.0,
-          "foreignNetValue": -1147250704.0343266
-        },
-        {
-          "date": "2026-11-20",
-          "close": 12.4,
-          "foreignNetVolume": 167400.0,
-          "foreignNetValue": 2044991021.7833078
-        },
-        {
-          "date": "2026-11-23",
-          "close": 12.4,
-          "foreignNetVolume": 124500.0,
-          "foreignNetValue": 1526602619.0051703
-        },
-        {
-          "date": "2026-11-25",
-          "close": 12.4,
-          "foreignNetVolume": 586900.0,
-          "foreignNetValue": 7223019303.884621
-        },
-        {
-          "date": "2026-11-26",
-          "close": 12.3,
-          "foreignNetVolume": 68400.0,
-          "foreignNetValue": 827123796.2428832
-        },
-        {
-          "date": "2026-11-27",
-          "close": 12.3,
-          "foreignNetVolume": 10500.0,
-          "foreignNetValue": 128054198.74037789
-        },
-        {
-          "date": "2026-11-30",
-          "close": 12.3,
-          "foreignNetVolume": -61600.0,
-          "foreignNetValue": -757411108.618052
-        },
-        {
-          "date": "2026-12-01",
-          "close": 13.3,
-          "foreignNetVolume": 700.0,
-          "foreignNetValue": 9161954.022988506
-        },
-        {
-          "date": "2026-12-02",
-          "close": 12.1,
-          "foreignNetVolume": -776300.0,
-          "foreignNetValue": -9628273091.9235
+          "date": "2026-12-03",
+          "close": 20.05,
+          "foreignNetVolume": 1615257.0,
+          "foreignNetValue": 32676985732.87494
         }
       ]
     },
@@ -4339,6 +2782,13 @@
           "propTradingNetValue": 122528765000.0,
           "propTradingNetDealValue": 28765000.0,
           "propTradingNetPTValue": 122500000000.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25.9,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -4467,6 +2917,12 @@
           "close": 26.2,
           "foreignNetVolume": -79927.0,
           "foreignNetValue": -2090477556.2376099
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25.9,
+          "foreignNetVolume": -210700.0,
+          "foreignNetValue": -5464256503.856041
         }
       ]
     },
@@ -4618,6 +3074,13 @@
           "propTradingNetValue": 4118810000.0,
           "propTradingNetDealValue": 4118810000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 13.6,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -4746,285 +3209,12 @@
           "close": 13.8,
           "foreignNetVolume": -364230.0,
           "foreignNetValue": -4995004065.675084
-        }
-      ]
-    },
-    "LPB": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 34.7,
-          "propTradingNetValue": -6090770000.0,
-          "propTradingNetDealValue": -6090770000.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 36.3,
-          "propTradingNetValue": 1978690000.0,
-          "propTradingNetDealValue": 1978690000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 36.45,
-          "propTradingNetValue": 5023935000.0,
-          "propTradingNetDealValue": 5023935000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 35.5,
-          "propTradingNetValue": -6884610000.0,
-          "propTradingNetDealValue": -6884610000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 34.9,
-          "propTradingNetValue": -13665935000.0,
-          "propTradingNetDealValue": -13665935000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 36.1,
-          "propTradingNetValue": 13626900000.0,
-          "propTradingNetDealValue": 13626900000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 36.2,
-          "propTradingNetValue": -2719490000.0,
-          "propTradingNetDealValue": -2719490000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 36.4,
-          "propTradingNetValue": 561160000.0,
-          "propTradingNetDealValue": 561160000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 36.25,
-          "propTradingNetValue": -3084215000.0,
-          "propTradingNetDealValue": -3084215000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 37.15,
-          "propTradingNetValue": 809280000.0,
-          "propTradingNetDealValue": 809280000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 36.7,
-          "propTradingNetValue": 4742440000.0,
-          "propTradingNetDealValue": 4742440000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 35.0,
-          "propTradingNetValue": -1842765000.0,
-          "propTradingNetDealValue": -1842765000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 34.2,
-          "propTradingNetValue": -3123985000.0,
-          "propTradingNetDealValue": -3123985000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 34.25,
-          "propTradingNetValue": -4056855000.0,
-          "propTradingNetDealValue": -4056855000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 34.25,
-          "propTradingNetValue": 295239030000.0,
-          "propTradingNetDealValue": 1936000000.0,
-          "propTradingNetPTValue": 293303030000.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 34.05,
-          "propTradingNetValue": -3223525000.0,
-          "propTradingNetDealValue": -3223525000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 32.0,
-          "propTradingNetValue": 6656065000.0,
-          "propTradingNetDealValue": 6656065000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 33.55,
-          "propTradingNetValue": 4493540000.0,
-          "propTradingNetDealValue": 4493540000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 34.45,
-          "propTradingNetValue": -68694785000.0,
-          "propTradingNetDealValue": -4164785000.0,
-          "propTradingNetPTValue": -64530000000.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 34.8,
-          "propTradingNetValue": -543250000.0,
-          "propTradingNetDealValue": -543250000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 34.25,
-          "propTradingNetValue": 63056260000.0,
-          "propTradingNetDealValue": -1869740000.0,
-          "propTradingNetPTValue": 64926000000.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 34.7,
-          "foreignNetVolume": -259200.0,
-          "foreignNetValue": -9074337763.975157
-        },
-        {
-          "date": "2026-11-04",
-          "close": 36.3,
-          "foreignNetVolume": 292300.0,
-          "foreignNetValue": 10478353595.539122
-        },
-        {
-          "date": "2026-11-05",
-          "close": 36.45,
-          "foreignNetVolume": -88400.0,
-          "foreignNetValue": -3240666193.635748
-        },
-        {
-          "date": "2026-11-06",
-          "close": 35.5,
-          "foreignNetVolume": 225010.0,
-          "foreignNetValue": 8048657362.648557
-        },
-        {
-          "date": "2026-11-09",
-          "close": 34.9,
-          "foreignNetVolume": -274440.0,
-          "foreignNetValue": -9579942105.668198
-        },
-        {
-          "date": "2026-11-10",
-          "close": 36.1,
-          "foreignNetVolume": 172695.0,
-          "foreignNetValue": 6210192792.233713
-        },
-        {
-          "date": "2026-11-11",
-          "close": 36.2,
-          "foreignNetVolume": -157700.0,
-          "foreignNetValue": -5755998141.442155
-        },
-        {
-          "date": "2026-11-12",
-          "close": 36.4,
-          "foreignNetVolume": 69420.0,
-          "foreignNetValue": 2525679909.882848
-        },
-        {
-          "date": "2026-11-13",
-          "close": 36.25,
-          "foreignNetVolume": 1170200.0,
-          "foreignNetValue": 42763662879.08999
-        },
-        {
-          "date": "2026-11-16",
-          "close": 37.15,
-          "foreignNetVolume": 889419.0,
-          "foreignNetValue": 33376717887.85724
-        },
-        {
-          "date": "2026-11-17",
-          "close": 36.7,
-          "foreignNetVolume": -470075.0,
-          "foreignNetValue": -17449137883.389076
-        },
-        {
-          "date": "2026-11-18",
-          "close": 35.0,
-          "foreignNetVolume": -1065560.0,
-          "foreignNetValue": -37777478445.92271
-        },
-        {
-          "date": "2026-11-19",
-          "close": 34.2,
-          "foreignNetVolume": -728700.0,
-          "foreignNetValue": -25247080255.081528
-        },
-        {
-          "date": "2026-11-20",
-          "close": 34.25,
-          "foreignNetVolume": 20200.0,
-          "foreignNetValue": 685425640.8438215
-        },
-        {
-          "date": "2026-11-23",
-          "close": 34.25,
-          "foreignNetVolume": -75790.0,
-          "foreignNetValue": -2587569826.5214458
-        },
-        {
-          "date": "2026-11-25",
-          "close": 34.05,
-          "foreignNetVolume": -141000.0,
-          "foreignNetValue": -4831786103.486137
-        },
-        {
-          "date": "2026-11-26",
-          "close": 32.0,
-          "foreignNetVolume": -307200.0,
-          "foreignNetValue": -10071551409.344358
-        },
-        {
-          "date": "2026-11-27",
-          "close": 33.55,
-          "foreignNetVolume": 819587.0,
-          "foreignNetValue": 27270416761.696297
-        },
-        {
-          "date": "2026-11-30",
-          "close": 34.45,
-          "foreignNetVolume": 336500.0,
-          "foreignNetValue": 11519717608.559685
-        },
-        {
-          "date": "2026-12-01",
-          "close": 34.8,
-          "foreignNetVolume": 202400.0,
-          "foreignNetValue": 7021140853.35949
-        },
-        {
-          "date": "2026-12-02",
-          "close": 34.25,
-          "foreignNetVolume": 43600.0,
-          "foreignNetValue": 1509443136.274063
+          "date": "2026-12-03",
+          "close": 13.6,
+          "foreignNetVolume": -451000.0,
+          "foreignNetValue": -6091625268.487893
         }
       ]
     },
@@ -5176,6 +3366,13 @@
           "propTradingNetValue": 282450195000.0,
           "propTradingNetDealValue": 282450195000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 18.3,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -5304,285 +3501,12 @@
           "close": 18.55,
           "foreignNetVolume": -1530300.0,
           "foreignNetValue": -28133054438.459435
-        }
-      ]
-    },
-    "MBS": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 15.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 16.1,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 16.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 16.2,
-          "propTradingNetValue": -288600000.0,
-          "propTradingNetDealValue": -288600000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 15.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 16.6,
-          "propTradingNetValue": 3300000000.0,
-          "propTradingNetDealValue": 3300000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 16.5,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 16.3,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 16.1,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 15.8,
-          "propTradingNetValue": 128800000.0,
-          "propTradingNetDealValue": 128800000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 15.8,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 15.5,
-          "propTradingNetValue": -1570000000.0,
-          "propTradingNetDealValue": -1570000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 15.5,
-          "propTradingNetValue": -124000000.0,
-          "propTradingNetDealValue": -124000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 15.5,
-          "propTradingNetValue": -1530000000.0,
-          "propTradingNetDealValue": -1530000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 15.5,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 15.1,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 14.5,
-          "propTradingNetValue": -2205000000.0,
-          "propTradingNetDealValue": -2205000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 14.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 14.8,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 15.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 14.8,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 15.0,
-          "foreignNetVolume": 450100.0,
-          "foreignNetValue": 6757030549.542048
-        },
-        {
-          "date": "2026-11-04",
-          "close": 16.1,
-          "foreignNetVolume": -1300.0,
-          "foreignNetValue": -20434885.508764267
-        },
-        {
-          "date": "2026-11-05",
-          "close": 16.0,
-          "foreignNetVolume": -268900.0,
-          "foreignNetValue": -4361380125.548966
-        },
-        {
-          "date": "2026-11-06",
-          "close": 16.2,
-          "foreignNetVolume": 775600.0,
-          "foreignNetValue": 12353730206.018854
-        },
-        {
-          "date": "2026-11-09",
-          "close": 15.9,
-          "foreignNetVolume": -88800.0,
-          "foreignNetValue": -1417535703.510569
-        },
-        {
-          "date": "2026-11-10",
-          "close": 16.6,
-          "foreignNetVolume": -258089.0,
-          "foreignNetValue": -4235028432.905812
-        },
-        {
-          "date": "2026-11-11",
-          "close": 16.5,
-          "foreignNetVolume": -573500.0,
-          "foreignNetValue": -9423665157.14332
-        },
-        {
-          "date": "2026-11-12",
-          "close": 16.3,
-          "foreignNetVolume": -380000.0,
-          "foreignNetValue": -6210639689.868456
-        },
-        {
-          "date": "2026-11-13",
-          "close": 16.1,
-          "foreignNetVolume": -387475.0,
-          "foreignNetValue": -6244167666.587737
-        },
-        {
-          "date": "2026-11-16",
-          "close": 15.8,
-          "foreignNetVolume": 115800.0,
-          "foreignNetValue": 1839678578.2442746
-        },
-        {
-          "date": "2026-11-17",
-          "close": 15.8,
-          "foreignNetVolume": 1950.0,
-          "foreignNetValue": 30807403.731164932
-        },
-        {
-          "date": "2026-11-18",
-          "close": 15.5,
-          "foreignNetVolume": 120400.0,
-          "foreignNetValue": 1879517275.8023708
-        },
-        {
-          "date": "2026-11-19",
-          "close": 15.5,
-          "foreignNetVolume": 257700.0,
-          "foreignNetValue": 4006703758.9906855
-        },
-        {
-          "date": "2026-11-20",
-          "close": 15.5,
-          "foreignNetVolume": -185400.0,
-          "foreignNetValue": -2842760084.395453
-        },
-        {
-          "date": "2026-11-23",
-          "close": 15.5,
-          "foreignNetVolume": -156100.0,
-          "foreignNetValue": -2406264183.6145134
-        },
-        {
-          "date": "2026-11-25",
-          "close": 15.1,
-          "foreignNetVolume": -154100.0,
-          "foreignNetValue": -2366922793.565383
-        },
-        {
-          "date": "2026-11-26",
-          "close": 14.5,
-          "foreignNetVolume": -132600.0,
-          "foreignNetValue": -1954998679.1638403
-        },
-        {
-          "date": "2026-11-27",
-          "close": 14.6,
-          "foreignNetVolume": -69500.0,
-          "foreignNetValue": -1018099068.7321129
-        },
-        {
-          "date": "2026-11-30",
-          "close": 14.8,
-          "foreignNetVolume": 75500.0,
-          "foreignNetValue": 1113751587.7198763
-        },
-        {
-          "date": "2026-12-01",
-          "close": 15.0,
-          "foreignNetVolume": -37900.0,
-          "foreignNetValue": -568213941.3712504
-        },
-        {
-          "date": "2026-12-02",
-          "close": 14.8,
-          "foreignNetVolume": -65400.0,
-          "foreignNetValue": -972790575.5817745
+          "date": "2026-12-03",
+          "close": 18.3,
+          "foreignNetVolume": -710602.0,
+          "foreignNetValue": -13012429774.63484
         }
       ]
     },
@@ -5734,6 +3658,13 @@
           "propTradingNetValue": 193367470000.0,
           "propTradingNetDealValue": -11827130000.0,
           "propTradingNetPTValue": 205194600000.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 16.1,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -5862,6 +3793,12 @@
           "close": 16.35,
           "foreignNetVolume": -3150400.0,
           "foreignNetValue": -51304563532.73593
+        },
+        {
+          "date": "2026-12-03",
+          "close": 16.1,
+          "foreignNetVolume": -1132300.0,
+          "foreignNetValue": -18296982152.889385
         }
       ]
     },
@@ -6013,6 +3950,13 @@
           "propTradingNetValue": -5586990000.0,
           "propTradingNetDealValue": -5586990000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 67.8,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -6141,285 +4085,12 @@
           "close": 68.2,
           "foreignNetVolume": -1541624.0,
           "foreignNetValue": -105728219443.68738
-        }
-      ]
-    },
-    "MSR": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 60.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 59.4,
-          "propTradingNetValue": -227620000.0,
-          "propTradingNetDealValue": -227620000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 62.8,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 61.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 62.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 60.2,
-          "propTradingNetValue": -294500000.0,
-          "propTradingNetDealValue": -294500000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 58.7,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 58.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 58.8,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 57.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 53.9,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 50.5,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 51.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 49.3,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 48.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 55.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 54.9,
-          "propTradingNetValue": -1187710000.0,
-          "propTradingNetDealValue": -1187710000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 54.5,
-          "propTradingNetValue": 807000000.0,
-          "propTradingNetDealValue": 807000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 53.7,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 55.0,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 57.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 60.0,
-          "foreignNetVolume": -3700.0,
-          "foreignNetValue": -221307900.54113296
-        },
-        {
-          "date": "2026-11-04",
-          "close": 59.4,
-          "foreignNetVolume": -9384.0,
-          "foreignNetValue": -560218510.3888503
-        },
-        {
-          "date": "2026-11-05",
-          "close": 62.8,
-          "foreignNetVolume": 111882.0,
-          "foreignNetValue": 6844450071.067107
-        },
-        {
-          "date": "2026-11-06",
-          "close": 61.4,
-          "foreignNetVolume": -24870.0,
-          "foreignNetValue": -1534608294.498578
-        },
-        {
-          "date": "2026-11-09",
-          "close": 62.0,
-          "foreignNetVolume": -6770.0,
-          "foreignNetValue": -413691726.82412684
-        },
-        {
-          "date": "2026-11-10",
-          "close": 60.2,
-          "foreignNetVolume": -14950.0,
-          "foreignNetValue": -903974700.760127
-        },
-        {
-          "date": "2026-11-11",
-          "close": 58.7,
-          "foreignNetVolume": -7714.0,
-          "foreignNetValue": -453904552.11590874
-        },
-        {
-          "date": "2026-11-12",
-          "close": 58.4,
-          "foreignNetVolume": 22380.0,
-          "foreignNetValue": 1298152170.1593435
-        },
-        {
-          "date": "2026-11-13",
-          "close": 58.8,
-          "foreignNetVolume": -8275.0,
-          "foreignNetValue": -484999480.74135435
-        },
-        {
-          "date": "2026-11-16",
-          "close": 57.9,
-          "foreignNetVolume": -5300.0,
-          "foreignNetValue": -307579776.9202942
-        },
-        {
-          "date": "2026-11-17",
-          "close": 53.9,
-          "foreignNetVolume": -23004.0,
-          "foreignNetValue": -1267860612.843813
-        },
-        {
-          "date": "2026-11-18",
-          "close": 50.5,
-          "foreignNetVolume": -137960.0,
-          "foreignNetValue": -7147585370.416025
-        },
-        {
-          "date": "2026-11-19",
-          "close": 51.6,
-          "foreignNetVolume": -11390.0,
-          "foreignNetValue": -584612253.0791094
-        },
-        {
-          "date": "2026-11-20",
-          "close": 49.3,
-          "foreignNetVolume": -51510.0,
-          "foreignNetValue": -2551107799.2599444
-        },
-        {
-          "date": "2026-11-23",
-          "close": 48.4,
-          "foreignNetVolume": -2496.0,
-          "foreignNetValue": -120408546.30834514
-        },
-        {
-          "date": "2026-11-25",
-          "close": 55.4,
-          "foreignNetVolume": -65870.0,
-          "foreignNetValue": -3532274500.5836816
-        },
-        {
-          "date": "2026-11-26",
-          "close": 54.9,
-          "foreignNetVolume": 22600.0,
-          "foreignNetValue": 1261680454.3359454
-        },
-        {
-          "date": "2026-11-27",
-          "close": 54.5,
-          "foreignNetVolume": -2100.0,
-          "foreignNetValue": -113903721.66027206
-        },
-        {
-          "date": "2026-11-30",
-          "close": 53.7,
-          "foreignNetVolume": 4730.0,
-          "foreignNetValue": 254502309.6654275
-        },
-        {
-          "date": "2026-12-01",
-          "close": 55.0,
-          "foreignNetVolume": 20.0,
-          "foreignNetValue": 1095024.4941427037
-        },
-        {
-          "date": "2026-12-02",
-          "close": 57.4,
-          "foreignNetVolume": 9600.0,
-          "foreignNetValue": 552144103.9210968
+          "date": "2026-12-03",
+          "close": 67.8,
+          "foreignNetVolume": -273300.0,
+          "foreignNetValue": -18551823001.04293
         }
       ]
     },
@@ -6571,6 +4242,13 @@
           "propTradingNetValue": -39985710000.0,
           "propTradingNetDealValue": -39985710000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 67.9,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -6699,285 +4377,12 @@
           "close": 68.7,
           "foreignNetVolume": 17630.0,
           "foreignNetValue": 1218078447.14182
-        }
-      ]
-    },
-    "NAB": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 12.6,
-          "propTradingNetValue": 608580000.0,
-          "propTradingNetDealValue": 608580000.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 12.65,
-          "propTradingNetValue": -27365000.0,
-          "propTradingNetDealValue": -27365000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 12.65,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 12.6,
-          "propTradingNetValue": -326725000.0,
-          "propTradingNetDealValue": -326725000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 12.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 12.8,
-          "propTradingNetValue": 68580000.0,
-          "propTradingNetDealValue": 68580000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 12.8,
-          "propTradingNetValue": 104735000.0,
-          "propTradingNetDealValue": 104735000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 13.0,
-          "propTradingNetValue": 143000000.0,
-          "propTradingNetDealValue": 143000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 13.2,
-          "propTradingNetValue": 174190000.0,
-          "propTradingNetDealValue": 174190000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 12.95,
-          "propTradingNetValue": -141650000.0,
-          "propTradingNetDealValue": -141650000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 12.6,
-          "propTradingNetValue": -466330000.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": -466330000.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 12.5,
-          "propTradingNetValue": -165000000.0,
-          "propTradingNetDealValue": -165000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 12.9,
-          "propTradingNetValue": -256780000.0,
-          "propTradingNetDealValue": -256780000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 13.0,
-          "propTradingNetValue": -2590000.0,
-          "propTradingNetDealValue": -2590000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 13.2,
-          "propTradingNetValue": 196910000.0,
-          "propTradingNetDealValue": 196910000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 12.8,
-          "propTradingNetValue": -6375000.0,
-          "propTradingNetDealValue": -6375000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 12.7,
-          "propTradingNetValue": -278130000.0,
-          "propTradingNetDealValue": -278130000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 12.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 12.6,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 12.65,
-          "propTradingNetValue": -1699755000.0,
-          "propTradingNetDealValue": -1699755000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 12.5,
-          "propTradingNetValue": -345240000.0,
-          "propTradingNetDealValue": -345240000.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 12.6,
-          "foreignNetVolume": 255460.0,
-          "foreignNetValue": 3199806601.9711537
-        },
-        {
-          "date": "2026-11-04",
-          "close": 12.65,
-          "foreignNetVolume": 253300.0,
-          "foreignNetValue": 3187691337.3586845
-        },
-        {
-          "date": "2026-11-05",
-          "close": 12.65,
-          "foreignNetVolume": -175320.0,
-          "foreignNetValue": -2194363390.437744
-        },
-        {
-          "date": "2026-11-06",
-          "close": 12.6,
-          "foreignNetVolume": 620600.0,
-          "foreignNetValue": 7820581412.093808
-        },
-        {
-          "date": "2026-11-09",
-          "close": 12.6,
-          "foreignNetVolume": -91060.0,
-          "foreignNetValue": -1138527310.332137
-        },
-        {
-          "date": "2026-11-10",
-          "close": 12.8,
-          "foreignNetVolume": 281000.0,
-          "foreignNetValue": 3571676583.4633384
-        },
-        {
-          "date": "2026-11-11",
-          "close": 12.8,
-          "foreignNetVolume": -60000.0,
-          "foreignNetValue": -767903653.3109508
-        },
-        {
-          "date": "2026-11-12",
-          "close": 13.0,
-          "foreignNetVolume": 659700.0,
-          "foreignNetValue": 8502742208.654127
-        },
-        {
-          "date": "2026-11-13",
-          "close": 13.2,
-          "foreignNetVolume": 381600.0,
-          "foreignNetValue": 4986946379.937265
-        },
-        {
-          "date": "2026-11-16",
-          "close": 12.95,
-          "foreignNetVolume": -129300.0,
-          "foreignNetValue": -1685995017.9190753
-        },
-        {
-          "date": "2026-11-17",
-          "close": 12.6,
-          "foreignNetVolume": -265940.0,
-          "foreignNetValue": -3373972132.765855
-        },
-        {
-          "date": "2026-11-18",
-          "close": 12.5,
-          "foreignNetVolume": -80457.0,
-          "foreignNetValue": -1005783519.2407775
-        },
-        {
-          "date": "2026-11-19",
-          "close": 12.9,
-          "foreignNetVolume": -112300.0,
-          "foreignNetValue": -1428257987.7272024
-        },
-        {
-          "date": "2026-11-20",
-          "close": 13.0,
-          "foreignNetVolume": -229605.0,
-          "foreignNetValue": -2968567531.00107
-        },
-        {
-          "date": "2026-11-23",
-          "close": 13.2,
-          "foreignNetVolume": 324100.0,
-          "foreignNetValue": 4242274878.629571
-        },
-        {
-          "date": "2026-11-25",
-          "close": 12.8,
-          "foreignNetVolume": -298800.0,
-          "foreignNetValue": -3854405053.185996
-        },
-        {
-          "date": "2026-11-26",
-          "close": 12.7,
-          "foreignNetVolume": -3800.0,
-          "foreignNetValue": -48287229.46025014
-        },
-        {
-          "date": "2026-11-27",
-          "close": 12.6,
-          "foreignNetVolume": -253800.0,
-          "foreignNetValue": -3206114669.856459
-        },
-        {
-          "date": "2026-11-30",
-          "close": 12.6,
-          "foreignNetVolume": -134993.0,
-          "foreignNetValue": -1700349425.5957482
-        },
-        {
-          "date": "2026-12-01",
-          "close": 12.65,
-          "foreignNetVolume": 1900.0,
-          "foreignNetValue": 24058284.62607193
-        },
-        {
-          "date": "2026-12-02",
-          "close": 12.5,
-          "foreignNetVolume": -146000.0,
-          "foreignNetValue": -1835853010.6007066
+          "date": "2026-12-03",
+          "close": 67.9,
+          "foreignNetVolume": 4400.0,
+          "foreignNetValue": 299264034.4706297
         }
       ]
     },
@@ -7129,6 +4534,13 @@
           "propTradingNetValue": 41664000.0,
           "propTradingNetDealValue": 41664000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 9.99,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -7257,6 +4669,12 @@
           "close": 10.1,
           "foreignNetVolume": -783745.0,
           "foreignNetValue": -7824763882.15714
+        },
+        {
+          "date": "2026-12-03",
+          "close": 9.99,
+          "foreignNetVolume": -1266400.0,
+          "foreignNetValue": -12658842082.395119
         }
       ]
     },
@@ -7408,6 +4826,13 @@
           "propTradingNetValue": -1229884000.0,
           "propTradingNetDealValue": -1229855000.0,
           "propTradingNetPTValue": -29000.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 10.55,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -7536,6 +4961,12 @@
           "close": 10.65,
           "foreignNetVolume": -277200.0,
           "foreignNetValue": -2969281738.4407225
+        },
+        {
+          "date": "2026-12-03",
+          "close": 10.55,
+          "foreignNetVolume": -43300.0,
+          "foreignNetValue": -461941683.991684
         }
       ]
     },
@@ -7687,6 +5118,13 @@
           "propTradingNetValue": 11847000.0,
           "propTradingNetDealValue": 11880000.0,
           "propTradingNetPTValue": -33000.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 10.65,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -7815,6 +5253,12 @@
           "close": 10.85,
           "foreignNetVolume": -410003.0,
           "foreignNetValue": -4431187900.120658
+        },
+        {
+          "date": "2026-12-03",
+          "close": 10.65,
+          "foreignNetVolume": 73600.0,
+          "foreignNetValue": 780173633.723841
         }
       ]
     },
@@ -7966,6 +5410,13 @@
           "propTradingNetValue": -9105305000.0,
           "propTradingNetDealValue": -9105305000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.25,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -8094,6 +5545,12 @@
           "close": 12.4,
           "foreignNetVolume": -1263199.0,
           "foreignNetValue": -15880606575.716644
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.25,
+          "foreignNetVolume": 875200.0,
+          "foreignNetValue": 10629210698.890373
         }
       ]
     },
@@ -8245,6 +5702,13 @@
           "propTradingNetValue": -122925000.0,
           "propTradingNetDealValue": -122925000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.9,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -8373,6 +5837,12 @@
           "close": 13.0,
           "foreignNetVolume": -758400.0,
           "foreignNetValue": -9919103989.777445
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.9,
+          "foreignNetVolume": 157763.0,
+          "foreignNetValue": 2038685857.3754575
         }
       ]
     },
@@ -8524,6 +5994,13 @@
           "propTradingNetValue": 15300000.0,
           "propTradingNetDealValue": 15300000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 17.15,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -8652,6 +6129,12 @@
           "close": 16.9,
           "foreignNetVolume": -697300.0,
           "foreignNetValue": -11877023562.933292
+        },
+        {
+          "date": "2026-12-03",
+          "close": 17.15,
+          "foreignNetVolume": -199200.0,
+          "foreignNetValue": -3405344135.444713
         }
       ]
     },
@@ -8800,9 +6283,16 @@
         {
           "date": "2026-12-02",
           "close": 27.4,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
+          "propTradingNetValue": -1644000000.0,
+          "propTradingNetDealValue": -1644000000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 27.2,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -8931,285 +6421,12 @@
           "close": 27.4,
           "foreignNetVolume": -446500.0,
           "foreignNetValue": -12251586379.960495
-        }
-      ]
-    },
-    "SBT": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 20.8,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 21.0,
-          "propTradingNetValue": 20850000.0,
-          "propTradingNetDealValue": 20850000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 21.1,
-          "propTradingNetValue": -1709365000.0,
-          "propTradingNetDealValue": -1709365000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 21.05,
-          "propTradingNetValue": -841000000.0,
-          "propTradingNetDealValue": -841000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 21.05,
-          "propTradingNetValue": -82095000.0,
-          "propTradingNetDealValue": -82095000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 21.1,
-          "propTradingNetValue": -4818051000.0,
-          "propTradingNetDealValue": -4818051000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 21.1,
-          "propTradingNetValue": -757485000.0,
-          "propTradingNetDealValue": -757485000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 21.0,
-          "propTradingNetValue": -211000000.0,
-          "propTradingNetDealValue": -211000000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 21.1,
-          "propTradingNetValue": -591860000.0,
-          "propTradingNetDealValue": -591860000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 21.2,
-          "propTradingNetValue": -2137340000.0,
-          "propTradingNetDealValue": -2137340000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 21.2,
-          "propTradingNetValue": -1790035000.0,
-          "propTradingNetDealValue": -1790035000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 21.15,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 21.1,
-          "propTradingNetValue": 0.0,
-          "propTradingNetDealValue": 0.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 21.1,
-          "propTradingNetValue": -127185000.0,
-          "propTradingNetDealValue": -127185000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 21.15,
-          "propTradingNetValue": 8380000.0,
-          "propTradingNetDealValue": 8380000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 21.25,
-          "propTradingNetValue": -1612200000.0,
-          "propTradingNetDealValue": -1612200000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 21.2,
-          "propTradingNetValue": 262920000.0,
-          "propTradingNetDealValue": 262920000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 21.2,
-          "propTradingNetValue": -183200000.0,
-          "propTradingNetDealValue": -183200000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 21.3,
-          "propTradingNetValue": -1185410000.0,
-          "propTradingNetDealValue": -1185410000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 21.35,
-          "propTradingNetValue": -2271710000.0,
-          "propTradingNetDealValue": -2271710000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 21.4,
-          "propTradingNetValue": -546990000.0,
-          "propTradingNetDealValue": -546990000.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 20.8,
-          "foreignNetVolume": -143100.0,
-          "foreignNetValue": -2969377797.029703
-        },
-        {
-          "date": "2026-11-04",
-          "close": 21.0,
-          "foreignNetVolume": -769324.0,
-          "foreignNetValue": -15998276147.916216
-        },
-        {
-          "date": "2026-11-05",
-          "close": 21.1,
-          "foreignNetVolume": -161668.0,
-          "foreignNetValue": -3397197436.3517303
-        },
-        {
-          "date": "2026-11-06",
-          "close": 21.05,
-          "foreignNetVolume": 30900.0,
-          "foreignNetValue": 646827599.1501417
-        },
-        {
-          "date": "2026-11-09",
-          "close": 21.05,
-          "foreignNetVolume": -155000.0,
-          "foreignNetValue": -3247295049.690606
-        },
-        {
-          "date": "2026-11-10",
-          "close": 21.1,
-          "foreignNetVolume": -87300.0,
-          "foreignNetValue": -1829697556.003223
-        },
-        {
-          "date": "2026-11-11",
-          "close": 21.1,
-          "foreignNetVolume": -50600.0,
-          "foreignNetValue": -1060522600.0360491
-        },
-        {
-          "date": "2026-11-12",
-          "close": 21.0,
-          "foreignNetVolume": -214800.0,
-          "foreignNetValue": -4496408578.553617
-        },
-        {
-          "date": "2026-11-13",
-          "close": 21.1,
-          "foreignNetVolume": -95100.0,
-          "foreignNetValue": -1984649222.8044968
-        },
-        {
-          "date": "2026-11-16",
-          "close": 21.2,
-          "foreignNetVolume": 204428.0,
-          "foreignNetValue": 4305279119.928888
-        },
-        {
-          "date": "2026-11-17",
-          "close": 21.2,
-          "foreignNetVolume": 13500.0,
-          "foreignNetValue": 284737133.0040078
-        },
-        {
-          "date": "2026-11-18",
-          "close": 21.15,
-          "foreignNetVolume": 9600.0,
-          "foreignNetValue": 202426108.24041337
-        },
-        {
-          "date": "2026-11-19",
-          "close": 21.1,
-          "foreignNetVolume": -79600.0,
-          "foreignNetValue": -1678861834.7648985
-        },
-        {
-          "date": "2026-11-20",
-          "close": 21.1,
-          "foreignNetVolume": -81090.0,
-          "foreignNetValue": -1702143383.3810887
-        },
-        {
-          "date": "2026-11-23",
-          "close": 21.15,
-          "foreignNetVolume": -29901.0,
-          "foreignNetValue": -627239109.4242902
-        },
-        {
-          "date": "2026-11-25",
-          "close": 21.25,
-          "foreignNetVolume": 41200.0,
-          "foreignNetValue": 871088217.3874116
-        },
-        {
-          "date": "2026-11-26",
-          "close": 21.2,
-          "foreignNetVolume": 23810.0,
-          "foreignNetValue": 502068603.5860362
-        },
-        {
-          "date": "2026-11-27",
-          "close": 21.2,
-          "foreignNetVolume": 44800.0,
-          "foreignNetValue": 949125656.2617525
-        },
-        {
-          "date": "2026-11-30",
-          "close": 21.3,
-          "foreignNetVolume": 64384.0,
-          "foreignNetValue": 1364023421.696948
-        },
-        {
-          "date": "2026-12-01",
-          "close": 21.35,
-          "foreignNetVolume": 113769.0,
-          "foreignNetValue": 2423563570.223301
-        },
-        {
-          "date": "2026-12-02",
-          "close": 21.4,
-          "foreignNetVolume": 36500.0,
-          "foreignNetValue": 777713536.6657254
+          "date": "2026-12-03",
+          "close": 27.2,
+          "foreignNetVolume": -258600.0,
+          "foreignNetValue": -7067135981.1801605
         }
       ]
     },
@@ -9361,6 +6578,13 @@
           "propTradingNetValue": 1047716000.0,
           "propTradingNetDealValue": 1047745000.0,
           "propTradingNetPTValue": -29000.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 10.25,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -9489,6 +6713,12 @@
           "close": 10.3,
           "foreignNetVolume": -2495162.0,
           "foreignNetValue": -25752969450.778015
+        },
+        {
+          "date": "2026-12-03",
+          "close": 10.25,
+          "foreignNetVolume": 47227.0,
+          "foreignNetValue": 484426946.86814356
         }
       ]
     },
@@ -9640,6 +6870,13 @@
           "propTradingNetValue": 0.0,
           "propTradingNetDealValue": 0.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.4,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -9768,285 +7005,12 @@
           "close": 12.4,
           "foreignNetVolume": 120000.0,
           "foreignNetValue": 1485677797.428926
-        }
-      ]
-    },
-    "SSB": {
-      "proprietary": [
-        {
-          "date": "2026-11-03",
-          "close": 15.0,
-          "propTradingNetValue": -1910200000.0,
-          "propTradingNetDealValue": -1910200000.0,
-          "propTradingNetPTValue": 0.0
         },
         {
-          "date": "2026-11-04",
-          "close": 15.15,
-          "propTradingNetValue": -307990000.0,
-          "propTradingNetDealValue": -307990000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-05",
-          "close": 15.15,
-          "propTradingNetValue": 1293550000.0,
-          "propTradingNetDealValue": 1293550000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-06",
-          "close": 14.8,
-          "propTradingNetValue": -1792560000.0,
-          "propTradingNetDealValue": -1792560000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 14.8,
-          "propTradingNetValue": -3802290000.0,
-          "propTradingNetDealValue": -3802290000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-10",
-          "close": 15.1,
-          "propTradingNetValue": 4008540000.0,
-          "propTradingNetDealValue": 4008540000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "close": 15.1,
-          "propTradingNetValue": -848530000.0,
-          "propTradingNetDealValue": -848530000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 15.05,
-          "propTradingNetValue": 1086780000.0,
-          "propTradingNetDealValue": 1086780000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-13",
-          "close": 15.05,
-          "propTradingNetValue": 3027285000.0,
-          "propTradingNetDealValue": 3027285000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-16",
-          "close": 15.4,
-          "propTradingNetValue": 26055000.0,
-          "propTradingNetDealValue": 26055000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-17",
-          "close": 15.15,
-          "propTradingNetValue": -2270035000.0,
-          "propTradingNetDealValue": 1701660000.0,
-          "propTradingNetPTValue": -3971695000.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 15.0,
-          "propTradingNetValue": -49045000.0,
-          "propTradingNetDealValue": -49045000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-19",
-          "close": 14.85,
-          "propTradingNetValue": -2311705000.0,
-          "propTradingNetDealValue": -2311705000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "close": 14.9,
-          "propTradingNetValue": -2431725000.0,
-          "propTradingNetDealValue": -1103235000.0,
-          "propTradingNetPTValue": -1328490000.0
-        },
-        {
-          "date": "2026-11-23",
-          "close": 14.95,
-          "propTradingNetValue": 1491180000.0,
-          "propTradingNetDealValue": 1491180000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "close": 14.9,
-          "propTradingNetValue": -1849360000.0,
-          "propTradingNetDealValue": -1849360000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "close": 14.9,
-          "propTradingNetValue": 4550555000.0,
-          "propTradingNetDealValue": 4550555000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "close": 15.1,
-          "propTradingNetValue": 1429930000.0,
-          "propTradingNetDealValue": 1429930000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "close": 15.2,
-          "propTradingNetValue": -2797605000.0,
-          "propTradingNetDealValue": -2797605000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "close": 16.25,
-          "propTradingNetValue": -4018635000.0,
-          "propTradingNetDealValue": -4018635000.0,
-          "propTradingNetPTValue": 0.0
-        },
-        {
-          "date": "2026-12-02",
-          "close": 16.0,
-          "propTradingNetValue": -411605000.0,
-          "propTradingNetDealValue": -411605000.0,
-          "propTradingNetPTValue": 0.0
-        }
-      ],
-      "foreignNet": [
-        {
-          "date": "2026-11-03",
-          "close": 15.0,
-          "foreignNetVolume": 14004.0,
-          "foreignNetValue": 209634027.10401833
-        },
-        {
-          "date": "2026-11-04",
-          "close": 15.15,
-          "foreignNetVolume": 200399.0,
-          "foreignNetValue": 3016076138.9498467
-        },
-        {
-          "date": "2026-11-05",
-          "close": 15.15,
-          "foreignNetVolume": -87303.0,
-          "foreignNetValue": -1320198127.1589108
-        },
-        {
-          "date": "2026-11-06",
-          "close": 14.8,
-          "foreignNetVolume": 91000.0,
-          "foreignNetValue": 1353745304.7734382
-        },
-        {
-          "date": "2026-11-09",
-          "close": 14.8,
-          "foreignNetVolume": -342500.0,
-          "foreignNetValue": -4997551679.81276
-        },
-        {
-          "date": "2026-11-10",
-          "close": 15.1,
-          "foreignNetVolume": 57700.0,
-          "foreignNetValue": 866550878.3571715
-        },
-        {
-          "date": "2026-11-11",
-          "close": 15.1,
-          "foreignNetVolume": 66300.0,
-          "foreignNetValue": 992554828.6209655
-        },
-        {
-          "date": "2026-11-12",
-          "close": 15.05,
-          "foreignNetVolume": 58300.0,
-          "foreignNetValue": 871681875.1442418
-        },
-        {
-          "date": "2026-11-13",
-          "close": 15.05,
-          "foreignNetVolume": 233500.0,
-          "foreignNetValue": 3488121745.059572
-        },
-        {
-          "date": "2026-11-16",
-          "close": 15.4,
-          "foreignNetVolume": 729300.0,
-          "foreignNetValue": 11041933475.560307
-        },
-        {
-          "date": "2026-11-17",
-          "close": 15.15,
-          "foreignNetVolume": -176200.0,
-          "foreignNetValue": -2668293215.0809526
-        },
-        {
-          "date": "2026-11-18",
-          "close": 15.0,
-          "foreignNetVolume": -24900.0,
-          "foreignNetValue": -370076046.8531469
-        },
-        {
-          "date": "2026-11-19",
-          "close": 14.85,
-          "foreignNetVolume": -287500.0,
-          "foreignNetValue": -4255168429.088442
-        },
-        {
-          "date": "2026-11-20",
-          "close": 14.9,
-          "foreignNetVolume": -186900.0,
-          "foreignNetValue": -2722793038.338119
-        },
-        {
-          "date": "2026-11-23",
-          "close": 14.95,
-          "foreignNetVolume": 30500.0,
-          "foreignNetValue": 451963605.67790985
-        },
-        {
-          "date": "2026-11-25",
-          "close": 14.9,
-          "foreignNetVolume": -14399.0,
-          "foreignNetValue": -213899767.52227402
-        },
-        {
-          "date": "2026-11-26",
-          "close": 14.9,
-          "foreignNetVolume": 106300.0,
-          "foreignNetValue": 1568310973.7643077
-        },
-        {
-          "date": "2026-11-27",
-          "close": 15.1,
-          "foreignNetVolume": 395499.0,
-          "foreignNetValue": 5941626743.043279
-        },
-        {
-          "date": "2026-11-30",
-          "close": 15.2,
-          "foreignNetVolume": 280527.0,
-          "foreignNetValue": 4225242250.4815173
-        },
-        {
-          "date": "2026-12-01",
-          "close": 16.25,
-          "foreignNetVolume": 174657.0,
-          "foreignNetValue": 2794951929.888175
-        },
-        {
-          "date": "2026-12-02",
-          "close": 16.0,
-          "foreignNetVolume": -294100.0,
-          "foreignNetValue": -4762163158.870173
+          "date": "2026-12-03",
+          "close": 12.4,
+          "foreignNetVolume": 32200.0,
+          "foreignNetValue": 396706257.21218663
         }
       ]
     },
@@ -10198,6 +7162,13 @@
           "propTradingNetValue": -871005000.0,
           "propTradingNetDealValue": -871005000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 18.85,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -10326,6 +7297,12 @@
           "close": 18.95,
           "foreignNetVolume": -534164.0,
           "foreignNetValue": -10197482638.099463
+        },
+        {
+          "date": "2026-12-03",
+          "close": 18.85,
+          "foreignNetVolume": -352627.0,
+          "foreignNetValue": -6647217132.136526
         }
       ]
     },
@@ -10477,6 +7454,13 @@
           "propTradingNetValue": -23483530000.0,
           "propTradingNetDealValue": -23483530000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 69.9,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -10605,6 +7589,12 @@
           "close": 71.5,
           "foreignNetVolume": -1742115.0,
           "foreignNetValue": -126867535076.47833
+        },
+        {
+          "date": "2026-12-03",
+          "close": 69.9,
+          "foreignNetVolume": -238000.0,
+          "foreignNetValue": -16751871492.483894
         }
       ]
     },
@@ -10756,6 +7746,13 @@
           "propTradingNetValue": -8066225000.0,
           "propTradingNetDealValue": -8066225000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 21.1,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -10884,6 +7881,12 @@
           "close": 21.2,
           "foreignNetVolume": 1825945.0,
           "foreignNetValue": 39215362313.04823
+        },
+        {
+          "date": "2026-12-03",
+          "close": 21.1,
+          "foreignNetVolume": 1244806.0,
+          "foreignNetValue": 26076733104.022587
         }
       ]
     },
@@ -11035,6 +8038,13 @@
           "propTradingNetValue": 13530000.0,
           "propTradingNetDealValue": 13530000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.3,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -11163,6 +8173,12 @@
           "close": 12.45,
           "foreignNetVolume": 111600.0,
           "foreignNetValue": 1374716691.0623198
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.3,
+          "foreignNetVolume": -53600.0,
+          "foreignNetValue": -660450653.7438236
         }
       ]
     },
@@ -11314,6 +8330,13 @@
           "propTradingNetValue": -314585000.0,
           "propTradingNetDealValue": -314585000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 27.5,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -11442,6 +8465,12 @@
           "close": 27.25,
           "foreignNetVolume": 401700.0,
           "foreignNetValue": 11011856264.2475
+        },
+        {
+          "date": "2026-12-03",
+          "close": 27.5,
+          "foreignNetVolume": 468100.0,
+          "foreignNetValue": 12752123076.9935
         }
       ]
     },
@@ -11593,6 +8622,13 @@
           "propTradingNetValue": -2240015000.0,
           "propTradingNetDealValue": -2240015000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.2,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -11721,6 +8757,12 @@
           "close": 12.3,
           "foreignNetVolume": -210500.0,
           "foreignNetValue": -2614250376.45993
+        },
+        {
+          "date": "2026-12-03",
+          "close": 12.2,
+          "foreignNetVolume": -70800.0,
+          "foreignNetValue": -862826254.7514348
         }
       ]
     },
@@ -11872,6 +8914,13 @@
           "propTradingNetValue": 1431150000.0,
           "propTradingNetDealValue": 1431150000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 49.35,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -12000,6 +9049,12 @@
           "close": 49.5,
           "foreignNetVolume": -1485513.0,
           "foreignNetValue": -74372129874.57285
+        },
+        {
+          "date": "2026-12-03",
+          "close": 49.35,
+          "foreignNetVolume": -340100.0,
+          "foreignNetValue": -16788110454.432375
         }
       ]
     },
@@ -12151,6 +9206,13 @@
           "propTradingNetValue": 53990000.0,
           "propTradingNetDealValue": 53990000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 18.55,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -12279,6 +9341,12 @@
           "close": 18.45,
           "foreignNetVolume": -357900.0,
           "foreignNetValue": -6669607742.893429
+        },
+        {
+          "date": "2026-12-03",
+          "close": 18.55,
+          "foreignNetVolume": 172488.0,
+          "foreignNetValue": 3191652248.2276344
         }
       ]
     },
@@ -12430,6 +9498,13 @@
           "propTradingNetValue": 6254150000.0,
           "propTradingNetDealValue": 6254150000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 55.7,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -12558,6 +9633,12 @@
           "close": 59.0,
           "foreignNetVolume": 448630.0,
           "foreignNetValue": 26753174820.526
+        },
+        {
+          "date": "2026-12-03",
+          "close": 55.7,
+          "foreignNetVolume": -4104053.0,
+          "foreignNetValue": -230991282457.63257
         }
       ]
     },
@@ -12709,6 +9790,13 @@
           "propTradingNetValue": -729028000.0,
           "propTradingNetDealValue": -727501000.0,
           "propTradingNetPTValue": -1527000.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 13.25,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -12837,6 +9925,12 @@
           "close": 13.25,
           "foreignNetVolume": -320917.0,
           "foreignNetValue": -4274102033.0441823
+        },
+        {
+          "date": "2026-12-03",
+          "close": 13.25,
+          "foreignNetVolume": 231347.0,
+          "foreignNetValue": 3067168318.0559607
         }
       ]
     },
@@ -12988,6 +10082,13 @@
           "propTradingNetValue": -3160560000.0,
           "propTradingNetDealValue": -3160560000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 230.1,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -13116,6 +10217,12 @@
           "close": 237.7,
           "foreignNetVolume": 202860.0,
           "foreignNetValue": 48444880130.76921
+        },
+        {
+          "date": "2026-12-03",
+          "close": 230.1,
+          "foreignNetVolume": -1198724.0,
+          "foreignNetValue": -275330573248.9778
         }
       ]
     },
@@ -13267,6 +10374,13 @@
           "propTradingNetValue": 204250000.0,
           "propTradingNetDealValue": 204250000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 11.85,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -13395,6 +10509,12 @@
           "close": 11.95,
           "foreignNetVolume": -2398800.0,
           "foreignNetValue": -28951927193.79244
+        },
+        {
+          "date": "2026-12-03",
+          "close": 11.85,
+          "foreignNetVolume": -2028479.0,
+          "foreignNetValue": -24001626378.27146
         }
       ]
     },
@@ -13546,6 +10666,13 @@
           "propTradingNetValue": 50400000.0,
           "propTradingNetDealValue": 50400000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 13.45,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -13674,6 +10801,12 @@
           "close": 13.5,
           "foreignNetVolume": -447600.0,
           "foreignNetValue": -6095715313.038088
+        },
+        {
+          "date": "2026-12-03",
+          "close": 13.45,
+          "foreignNetVolume": -263400.0,
+          "foreignNetValue": -3547898112.1187143
         }
       ]
     },
@@ -13825,6 +10958,13 @@
           "propTradingNetValue": 6827510000.0,
           "propTradingNetDealValue": 6827510000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 55.1,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -13953,6 +11093,12 @@
           "close": 54.3,
           "foreignNetVolume": 1053356.0,
           "foreignNetValue": 57603449052.91124
+        },
+        {
+          "date": "2026-12-03",
+          "close": 55.1,
+          "foreignNetVolume": 501661.0,
+          "foreignNetValue": 27567907665.881474
         }
       ]
     },
@@ -14104,6 +11250,13 @@
           "propTradingNetValue": -21806925000.0,
           "propTradingNetDealValue": -21806925000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 20.1,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -14232,6 +11385,12 @@
           "close": 20.1,
           "foreignNetVolume": -1064800.0,
           "foreignNetValue": -21775659411.73069
+        },
+        {
+          "date": "2026-12-03",
+          "close": 20.1,
+          "foreignNetVolume": 825100.0,
+          "foreignNetValue": 16629011506.006897
         }
       ]
     },
@@ -14383,6 +11542,13 @@
           "propTradingNetValue": 3243295000.0,
           "propTradingNetDealValue": 3243295000.0,
           "propTradingNetPTValue": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 23.45,
+          "propTradingNetValue": null,
+          "propTradingNetDealValue": null,
+          "propTradingNetPTValue": null
         }
       ],
       "foreignNet": [
@@ -14511,6 +11677,12 @@
           "close": 24.1,
           "foreignNetVolume": -796700.0,
           "foreignNetValue": -19231168515.799335
+        },
+        {
+          "date": "2026-12-03",
+          "close": 23.45,
+          "foreignNetVolume": -281400.0,
+          "foreignNetValue": -6599844250.859488
         }
       ]
     }
