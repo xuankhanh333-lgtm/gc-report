@@ -16,16 +16,22 @@ permissions:
   pages: write
   id-token: write
 jobs:
-  deploy:
+  # Tach build/deploy (mau chuan cua GitHub): deploy-pages chay ngay sau upload trong cung job
+  # thi API artifact doi khi chua thay artifact ("Found 0 artifact(s)") -> fail ~3-7% run.
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
